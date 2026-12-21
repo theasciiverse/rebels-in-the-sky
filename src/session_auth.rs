@@ -1,5 +1,4 @@
-use rand::{RngExt, SeedableRng};
-use rand_chacha::ChaCha8Rng;
+use rand::RngExt;
 use rand_distr::Alphanumeric;
 use serde::{Deserialize, Serialize};
 use sha2::{Digest, Sha256};
@@ -34,7 +33,7 @@ impl SessionAuth {
 }
 
 pub fn generate_user_id() -> String {
-    let buf_id = ChaCha8Rng::from_rng(&mut rand::rng())
+    let buf_id = rand::rng()
         .sample_iter(&Alphanumeric)
         .take(8)
         .collect::<Vec<u8>>()
