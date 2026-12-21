@@ -1,9 +1,9 @@
 # Changes from upstream
 
-This is the Asciiverse packaging of Rebels in the Sky 1.8.1
+This is the Asciiverse packaging of Rebels in the Sky 1.9.0
 (GPL-3.0-or-later) by Alessandro Ricottone
 (github.com/ricott1/rebels-in-the-sky). `main` is upstream's `main` at
-their `v1.8.1` tag, with their history; the `upstream` remote points there.
+their `v1.9.0` tag, with their history; the `upstream` remote points there.
 
 ## The game
 
